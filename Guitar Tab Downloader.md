@@ -26,7 +26,7 @@
 
 <!-- Button 1 -->
 <div align="center">
-  <a href="https://share.google/2fQoBq2PYRCdoLWAT">
+  <a href="https://share.google/4aapY4Pzwd2DsLMZW">
     <img src="https://img.shields.io/badge/📖%20OPEN%20THE%20GUIDE-BF360C?style=for-the-badge&logo=google&labelColor=1A1A1A&color=FF7043" alt="Open the Guide" />
   </a>
 </div>
@@ -88,7 +88,7 @@ Most tab sites are cluttered, full of ads, and inconsistent. **This guide shows 
 
 <!-- Button 2 -->
 <div align="center">
-  <a href="https://share.google/2fQoBq2PYRCdoLWAT">
+  <a href="https://share.google/4aapY4Pzwd2DsLMZW">
     <img src="https://img.shields.io/badge/🚀%20START%20THE%20GUIDE-BF360C?style=for-the-badge&logo=google&labelColor=1A1A1A&color=FF7043" alt="Start the Guide" />
   </a>
 </div>
@@ -178,7 +178,7 @@ Add capo, tuning, and personal fingerings.
 
 <!-- Button 3 -->
 <div align="center">
-  <a href="https://share.google/2fQoBq2PYRCdoLWAT">
+  <a href="https://share.google/4aapY4Pzwd2DsLMZW">
     <img src="https://img.shields.io/badge/⬇️%20OPEN%20THE%20GUIDE-BF360C?style=for-the-badge&logo=google&labelColor=1A1A1A&color=FF7043" alt="Open the Guide" />
   </a>
 </div>
